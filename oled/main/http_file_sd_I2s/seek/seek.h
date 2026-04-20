@@ -1,0 +1,1 @@
+void play_time_control(int *out_ms, const char *cmd);

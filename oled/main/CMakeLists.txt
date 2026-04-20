@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "button/board_button.c"
+        "web_redio_ui/i2c_oled_example_main.c"
+        "web_redio_ui/lvgl_demo_ui.c"
+        "web_redio_ui/lv_font_myfont_8.c"
+        "http_file_sd_I2s/seek/seek.c"
+        "http_file_sd_I2s/http_file_sd_I2s.c"
+        "time/get_time.c"
+        "main.c"
+    INCLUDE_DIRS
+        "."
+        "button"
+        "web_redio_ui"
+        "http_file_sd_I2s"
+        "http_file_sd_I2s/seek"
+        "time"
+)
